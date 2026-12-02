@@ -8,7 +8,6 @@ const AdminPanel = lazy(() => import('./AdminPanel'));
 
 // Assets
 import logoImg from './assets/dgames2.png';
-import customIcon from './assets/Artboeeeeeeeaeeeerd 1.png';
 
 const API_BASE = import.meta.env.VITE_API_URL || (window.location.hostname === 'localhost' ? 'http://localhost:8000' : window.location.origin);
 
